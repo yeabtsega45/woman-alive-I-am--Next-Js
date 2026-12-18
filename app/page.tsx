@@ -1,3 +1,4 @@
+import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
 import AppleSnakeSection from "@/components/sections/AppleSnakeSection";
 import CertaintySection from "@/components/sections/CertaintySection";
@@ -14,6 +15,7 @@ export default function Home() {
       <AppleSnakeSection />
       <CertaintySection />
       <StoryRewriteSection />
+      <Footer />
     </main>
   );
 }
