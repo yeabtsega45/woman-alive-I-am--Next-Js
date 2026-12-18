@@ -1,5 +1,6 @@
 import Navbar from "@/components/layout/Navbar";
 import AppleSnakeSection from "@/components/sections/AppleSnakeSection";
+import CertaintySection from "@/components/sections/CertaintySection";
 import ContextCreator from "@/components/sections/ContextCreator";
 import Hero from "@/components/sections/Hero";
 
@@ -10,6 +11,7 @@ export default function Home() {
       <Hero />
       <ContextCreator />
       <AppleSnakeSection />
+      <CertaintySection />
     </main>
   );
 }
