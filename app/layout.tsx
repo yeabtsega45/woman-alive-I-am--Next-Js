@@ -27,7 +27,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${cormorant.variable} ${montserrat.variable}`}
+        className={`${cormorant.variable} ${montserrat.variable} antialiased`}
       >
         {children}
       </body>
