@@ -3,6 +3,7 @@ import AppleSnakeSection from "@/components/sections/AppleSnakeSection";
 import CertaintySection from "@/components/sections/CertaintySection";
 import ContextCreator from "@/components/sections/ContextCreator";
 import Hero from "@/components/sections/Hero";
+import StoryRewriteSection from "@/components/sections/StoryRewriteSection";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <ContextCreator />
       <AppleSnakeSection />
       <CertaintySection />
+      <StoryRewriteSection />
     </main>
   );
 }
