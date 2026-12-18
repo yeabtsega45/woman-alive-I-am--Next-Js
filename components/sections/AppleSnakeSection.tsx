@@ -86,19 +86,6 @@ export default function AppleSnakeSection() {
           </div>
         </div>
 
-        {/* Bottom Editorial Details */}
-        <div className="mt-16 flex items-center justify-between border-t border-white/20 pt-5 md:mt-24">
-
-          <p className="font-modern text-[8px] tracking-[0.2em] text-white/45 sm:text-[9px]">
-            WOMAN (ALIVE!)
-          </p>
-
-          <p className="font-modern text-[8px] tracking-[0.2em] text-white/45 sm:text-[9px]">
-            TRANSFORMATION IS A CHOICE.
-          </p>
-
-        </div>
-
       </div>
     </section>
   );

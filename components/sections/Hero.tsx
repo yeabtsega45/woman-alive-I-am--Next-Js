@@ -54,7 +54,7 @@ export default function Hero() {
       {/* Bottom Scroll Indicator */}
       <a
         href="#context"
-        className="absolute bottom-7 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-3 text-[8px] tracking-[0.25em] text-white/55 transition-colors hover:text-[#f4df00]"
+        className="absolute bottom-1 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-3 text-[8px] tracking-[0.25em] text-white/55 transition-colors hover:text-[#f4df00]"
       >
         <span>SCROLL TO EXPLORE</span>
 

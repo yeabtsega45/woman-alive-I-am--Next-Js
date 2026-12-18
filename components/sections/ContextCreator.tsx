@@ -79,7 +79,7 @@ export default function ContextCreator() {
         </div>
 
         {/* Footer Note */}
-        <div className="mt-24 flex flex-col gap-5 border-t border-white/10 pt-7 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-24 flex flex-col gap-5 pt-7 sm:flex-row sm:items-center sm:justify-between">
 
           <p className="max-w-2xl text-[9px] font-medium leading-6 tracking-[0.2em] text-white/45 md:text-[10px]">
             <span className="mr-2 text-[#f4df00]">*</span>

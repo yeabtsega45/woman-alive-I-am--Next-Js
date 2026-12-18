@@ -69,12 +69,6 @@ export default function StoryRewriteSection() {
         </div>
       </div>
 
-      {/* Editorial Footer */}
-      <div className="font-modern absolute bottom-5 left-6 right-6 z-10 flex items-center justify-between text-[9px] uppercase tracking-[0.18em] text-white/50 sm:left-10 sm:right-10 md:bottom-7 lg:left-16 lg:right-16">
-        <span>WOMAN (ALIVE!)</span>
-        <span>EVERY STORY CAN BE REWRITTEN.</span>
-      </div>
-
     </section>
   );
 }
