@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="relative w-full border-t border-white/10 bg-ink">
       <div className="h-px w-full bg-gradient-to-r from-transparent via-alive to-inquiry" />
 
-      <div className="mx-auto flex min-h-[210px] w-full max-w-[1600px] flex-col items-start justify-center gap-8 px-6 py-10 sm:flex-row sm:items-center sm:justify-between sm:px-10 lg:px-16 xl:px-20">
+      <div className="mx-auto flex w-full max-w-[1600px] flex-col items-start justify-center gap-8 px-6 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-10 lg:px-16 xl:px-20">
         <Link
           href="/"
           aria-label="Woman Alive home"
@@ -64,6 +64,17 @@ export default function Footer() {
             )
           </span>
         </Link>
+      </div>
+
+      {/* Bottom Editorial Line */}
+      <div className="relative mx-auto flex max-w-[1600px] flex-col justify-between gap-3 border-t border-white/[0.07] px-6 py-5 sm:px-10 md:flex-row md:items-center lg:px-16 xl:px-20">
+        <p className="font-modern text-[9px] uppercase tracking-[0.18em] text-white/30">
+          © 2026 WOMAN (ALIVE!)
+        </p>
+
+        <p className="font-modern text-[9px] uppercase tracking-[0.18em] text-white/30">
+          GROWTH BEGINS WITH A DIFFERENT PERSPECTIVE.
+        </p>
       </div>
     </footer>
   );
