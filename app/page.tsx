@@ -1,4 +1,5 @@
 import Navbar from "@/components/layout/Navbar";
+import AppleSnakeSection from "@/components/sections/AppleSnakeSection";
 import ContextCreator from "@/components/sections/ContextCreator";
 import Hero from "@/components/sections/Hero";
 
@@ -8,6 +9,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       <ContextCreator />
+      <AppleSnakeSection />
     </main>
   );
 }
