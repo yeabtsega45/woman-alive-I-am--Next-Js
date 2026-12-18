@@ -1,6 +1,10 @@
 
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Montserrat } from "next/font/google";
+import {
+  Cormorant_Garamond,
+  Montserrat,
+} from "next/font/google";
+
 import "./globals.css";
 
 const cormorant = Cormorant_Garamond({
@@ -12,11 +16,13 @@ const cormorant = Cormorant_Garamond({
 const montserrat = Montserrat({
   subsets: ["latin"],
   variable: "--font-montserrat",
+  weight: ["300", "400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
-  title: "Woman (ALIVE!)",
-  description: "Never the one you met last time.",
+  title: "Woman (ALIVE!) | The Most Interesting",
+  description:
+    "Growth, human transformation and innovative thinking through story and system design.",
 };
 
 export default function RootLayout({

@@ -1,74 +1,104 @@
+
 import Image from "next/image";
 
 export default function CertaintySection() {
   return (
-    <section className="relative flex min-h-screen w-full items-end overflow-hidden bg-[#111111]">
+    <section className="group relative flex min-h-[90svh] w-full items-end overflow-hidden bg-[#111111] md:min-h-screen">
 
       {/* Background Image */}
-      <div className="absolute inset-0">
+      <div className="absolute inset-0 overflow-hidden">
         <Image
           src="/images/certainty-bg.webp"
-          alt=""
+          alt="A monochromatic editorial portrait"
           fill
           sizes="100vw"
-          className="object-cover object-center grayscale"
+          className="object-cover object-center grayscale transition-transform duration-[2000ms] ease-out group-hover:scale-[1.035]"
         />
       </div>
 
-      {/* Dark Overlay */}
+      {/* Cinematic Dark Overlay */}
       <div className="absolute inset-0 bg-black/40" />
 
       {/* Bottom Gradient */}
-      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-black/20" />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-black/20" />
+
+      {/* Side Gradient */}
+      <div className="absolute inset-0 bg-gradient-to-r from-black/35 via-transparent to-black/10" />
 
       {/* Content */}
-      <div className="relative z-10 mx-auto flex w-full max-w-[1600px] flex-col justify-between gap-12 px-6 pb-16 sm:px-10 md:pb-24 lg:flex-row lg:items-end lg:px-16 xl:px-20">
+      <div className="relative z-10 mx-auto flex w-full max-w-[1800px] flex-col px-6 pb-16 pt-28 sm:px-10 sm:pb-20 md:px-14 md:pb-28 lg:px-20">
 
-        {/* Left Content */}
-        <div className="max-w-3xl">
+        {/* Editorial Label */}
+        <div className="mb-auto flex items-center gap-3">
+          <span className="h-px w-8 bg-[#d41467]" />
 
-          <p
-            className="mb-4 inline-block text-[12px] font-medium uppercase tracking-[0.18em] text-white/90 decoration-[#e6005c] decoration-[2px] line-through sm:text-sm"
-            style={{ fontFamily: "var(--font-montserrat)" }}
-          >
-            She knows.
+          <span className="font-modern text-[9px] font-medium tracking-[0.25em] text-white/65 sm:text-[10px]">
+            THE ART OF UNCERTAINTY / 03
+          </span>
+        </div>
+
+        {/* Main Content */}
+        <div className="mt-40 flex flex-col justify-between gap-12 lg:mt-56 lg:flex-row lg:items-end lg:gap-10">
+
+          {/* Left Content */}
+          <div className="max-w-4xl">
+
+            {/* Crossed Out Statement */}
+            <p className="mb-5 inline-block font-modern text-[10px] font-medium uppercase tracking-[0.22em] text-white/65 line-through decoration-[#d41467] decoration-[2px] sm:text-xs md:mb-7 md:text-sm">
+              She knows.
+            </p>
+
+            {/* Main Heading */}
+            <h2 className="font-editorial text-[clamp(3rem,7.5vw,6.5rem)] font-medium leading-[0.98] tracking-[-0.035em] text-[#f4f0e8]">
+              only certain
+              <br />
+
+              <span className="italic text-[#f4f0e8]">
+                of nothing.
+              </span>
+            </h2>
+
+          </div>
+
+          {/* Right Content */}
+          <div className="flex items-center gap-4 self-start lg:mb-2 lg:gap-6 lg:self-end">
+
+            {/* Ampersand */}
+            <span
+              className="font-editorial text-[90px] font-medium leading-[0.7] text-[#d41467] sm:text-[110px] lg:text-[140px]"
+              aria-hidden="true"
+            >
+              &
+            </span>
+
+            {/* CTA */}
+            <a
+              href="#five-names"
+              className="group/link flex items-center gap-4 border-b border-[#d41467]/70 pb-3 font-modern text-sm font-light tracking-wide text-white/90 transition-all duration-300 hover:border-[#f4df00] hover:text-[#f4df00] sm:text-base md:text-lg"
+            >
+              <span>five names she bears</span>
+
+              <span className="inline-block text-[#d41467] transition-transform duration-300 group-hover/link:translate-x-2 group-hover/link:text-[#f4df00]">
+                →
+              </span>
+            </a>
+
+          </div>
+        </div>
+
+        {/* Bottom Editorial Details */}
+        <div className="mt-16 flex items-center justify-between border-t border-white/20 pt-5 md:mt-24">
+
+          <p className="font-modern text-[8px] tracking-[0.2em] text-white/45 sm:text-[9px]">
+            WOMAN (ALIVE!)
           </p>
 
-          <h2
-            className="text-4xl font-medium leading-[1.05] tracking-[-0.025em] text-[#f5f1e8] sm:text-5xl md:text-6xl lg:text-7xl xl:text-[60px]"
-            style={{ fontFamily: "var(--font-cormorant)" }}
-          >
-            only certain of nothing.
-          </h2>
+          <p className="font-modern text-[8px] tracking-[0.2em] text-white/45 sm:text-[9px]">
+            EMBRACE THE UNKNOWN.
+          </p>
 
         </div>
 
-        {/* Right Content */}
-        <div className="flex items-center gap-5 self-start lg:self-end lg:gap-7">
-
-          {/* Ampersand */}
-          <span
-            className="text-[100px] font-medium leading-[0.7] text-[#e6005c] sm:text-[120px] lg:text-[145px]"
-            style={{ fontFamily: "var(--font-cormorant)" }}
-            aria-hidden="true"
-          >
-            &
-          </span>
-
-          {/* Navigation Link */}
-          <a
-            href="#five-names"
-            className="group flex items-center gap-3 border-b border-[#e6005c] pb-2 text-base text-white transition-colors duration-300 hover:text-[#e6005c] sm:text-lg lg:text-2xl"
-            style={{ fontFamily: "var(--font-montserrat)" }}
-          >
-            <span>five names she bears</span>
-
-            <span className="inline-block transition-transform duration-300 group-hover:translate-x-2">
-              →
-            </span>
-          </a>
-
-        </div>
       </div>
     </section>
   );

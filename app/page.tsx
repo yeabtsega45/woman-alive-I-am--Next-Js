@@ -8,7 +8,7 @@ import StoryRewriteSection from "@/components/sections/StoryRewriteSection";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#111111] text-white">
+    <main className="min-h-screen overflow-hidden bg-[#111111] text-[#f4f0e8]">
       <Navbar />
       <Hero />
       <ContextCreator />
